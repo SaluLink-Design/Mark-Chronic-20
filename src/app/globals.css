@@ -3,6 +3,8 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --brand: #0ea5e9; /* sky-500 */
+  --brand-dark: #0369a1; /* sky-800 */
 }
 
 @theme inline {
@@ -16,6 +18,8 @@
   :root {
     --background: #0a0a0a;
     --foreground: #ededed;
+    --brand: #38bdf8;
+    --brand-dark: #075985;
   }
 }
 
@@ -24,3 +28,7 @@ body {
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
 }
+
+.btn-brand { background: var(--brand); color: white; }
+.btn-brand:hover { background: var(--brand-dark); }
+.brand-bar { background: var(--brand); }
